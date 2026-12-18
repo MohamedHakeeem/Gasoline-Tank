@@ -4,7 +4,8 @@
 
 **An insulated twin-cylinder fuel tank in a sheet-metal shell on a welded box-section chassis. I designed it myself in SolidWorks.**
 
-![Gasoline Tank, exterior view](images/01-hero-exterior.jpg)
+![Gasoline Tank, exterior view]
+<img width="1600" height="1610" alt="01-hero-exterior" src="https://github.com/user-attachments/assets/b52a6887-5d67-4b64-806c-e6a3b411e888" />
 
 `SolidWorks` · `Sheet-metal design` · `Welded frame design` · `Thermal insulation` · `SolidWorks Visualize`
 
@@ -20,7 +21,8 @@ From the outside it's a plain, clean box. The design is in what's inside it: the
 
 ## Orbit
 
-![360 degree orbit preview](media/orbit-preview.gif)
+![360 degree orbit preview]
+<img width="300" height="360" alt="orbit-preview" src="https://github.com/user-attachments/assets/bbd06960-c720-4cdd-8fc4-ac1b60249c3e" />
 
 <!-- Full-quality video: edit this README on github.com, drag the orbit video (.mp4) into the editor,
      and GitHub will insert a link here that plays inline. Put it on its own line below this comment. -->
@@ -43,13 +45,15 @@ From the outside it's a plain, clean box. The design is in what's inside it: the
 
 ### 1. Exterior: a clean sheet-metal shell
 
-![Exterior view](images/01-hero-exterior.jpg)
+![Exterior view]
+<img width="1600" height="1610" alt="01-hero-exterior" src="https://github.com/user-attachments/assets/8b53a97e-eff7-48d2-93b8-3a900f9ef021" />
 
 The outside is a closed sheet-metal box with its panels joined at tidy seams. The few things that break the surface are the **pipe connections**: two vertical pipes through the top panel, and one horizontal pipe at the upper and lower positions on the end face, lining up with the two cylinders inside. Each pipe passes through the shell on a small plate, so the panel stays rigid around the opening.
 
 ### 2. Inside: two cylinders in an insulated shell
 
-![Internal view with the shell made transparent](images/02-internal-xray-view.jpg)
+![Internal view with the shell made transparent]
+<img width="1800" height="1810" alt="02-internal-xray-view" src="https://github.com/user-attachments/assets/41d20a9c-04c6-4a15-9d4e-46b8a5fa5938" />
 
 Here the shell is rendered transparent. The two **cylinders** run along the length of the tank, one above the other, and each has its own pipe at the end. Around them you can see the **insulation layer** (the brown band that follows the inside of the shell), so heat stays in the tank instead of escaping through the metal. The shell is built as an outer skin over that layer, not as a bare box around the cylinders.
 
@@ -58,20 +62,6 @@ Here the shell is rendered transparent. The two **cylinders** run along the leng
 The base is a **welded frame of box-section tube** that lifts the tank clear of the floor. A diagonal brace across the end of the frame keeps it from racking, and the corners are closed with end caps for a finished look.
 
 ---
-
-## Specifications
-
-| Item | Value |
-| --- | --- |
-| Type | Insulated twin-cylinder fuel tank |
-| Medium | Gasoline |
-| Construction | Sheet-metal shell, welded box-section chassis |
-| Insulation | Wool |
-| Cylinder diameter and length | _fill in_ |
-| Capacity | _fill in_ |
-| Shell sheet thickness | _fill in_ |
-| Overall size (W × D × H) | _fill in_ |
-| Weight | _fill in_ |
 
 ## My role
 
