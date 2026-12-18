@@ -21,7 +21,6 @@ From the outside it's a plain, clean box. The design is in what's inside it: the
 
 ## Orbit
 ![360 degree orbit preview]
-
 <img width="300" height="360" alt="orbit-preview" src="https://github.com/user-attachments/assets/bbd06960-c720-4cdd-8fc4-ac1b60249c3e" />
 
 <!-- Full-quality video: edit this README on github.com, drag the orbit video (.mp4) into the editor,
